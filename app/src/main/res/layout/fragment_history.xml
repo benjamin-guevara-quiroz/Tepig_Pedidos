@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSurface">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Historial de Pedidos"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="@dimen/text_size_xlarge"
+        android:fontFamily="@font/poppins_bold"
+        android:padding="@dimen/padding_large"
+        android:background="?attr/colorSurfaceVariant"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_orders"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="@dimen/padding_medium"
+        android:clipToPadding="false"/>
+</LinearLayout>

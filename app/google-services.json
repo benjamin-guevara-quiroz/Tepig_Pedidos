@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473954779270",
+    "project_id": "ig-pedidos",
+    "storage_bucket": "ig-pedidos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473954779270:android:4d3051d781e819dd1ad107",
+        "android_client_info": {
+          "package_name": "com.proyecto.tepig_pedidos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7neKC-Hglp-0z4uSxiVyugBCfArLbY-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
